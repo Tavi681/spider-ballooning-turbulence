@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store
+*.h5
+*.npz
+results/ml_samples*/
+results/**/ml_samples*/
+*.egg-info/
